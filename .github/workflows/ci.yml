@@ -38,12 +38,12 @@ jobs:
         run: rustup toolchain install nightly --profile minimal --component rustfmt
 
       - name: Install tools
-        uses: taiki-e/install-action@v2.87.29
+        uses: taiki-e/install-action@v2.91.5
         with:
           tool: just,rumdl,cargo-deny
 
       - name: Cache Rust builds
-        uses: Swatinem/rust-cache@v2.9.2
+        uses: Swatinem/rust-cache@v2.9.3
 
       - name: Check formatting
         run: just fmt-check
@@ -81,7 +81,7 @@ jobs:
           toolchain: stable
 
       - name: Cache Rust builds
-        uses: Swatinem/rust-cache@v2.9.2
+        uses: Swatinem/rust-cache@v2.9.3
 
       - name: Test
         run: cargo test --locked
@@ -104,7 +104,7 @@ jobs:
           toolchain: "1.91"
 
       - name: Cache Rust builds
-        uses: Swatinem/rust-cache@v2.9.2
+        uses: Swatinem/rust-cache@v2.9.3
 
       - name: Check
         run: cargo check --locked --all-targets
