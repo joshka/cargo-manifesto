@@ -30,7 +30,7 @@ jobs:
           toolchain: stable
 
       - name: Run release-plz
-        uses: release-plz/action@v0.5.142
+        uses: release-plz/action@v0.5.149
         with:
           command: release
           config: .config/release-plz.toml
@@ -60,7 +60,7 @@ jobs:
           toolchain: stable
 
       - name: Run release-plz
-        uses: release-plz/action@v0.5.142
+        uses: release-plz/action@v0.5.149
         with:
           command: release-pr
           config: .config/release-plz.toml
