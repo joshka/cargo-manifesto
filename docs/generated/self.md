@@ -32,7 +32,7 @@ What our dependencies do is a matter of foreign policy.
 ## Article 5: The one right version
 
 For every package there is one correct version. Our lockfile records several
-versions of winnow, and we stand firmly behind the correct one.
+versions of windows-link, and we stand firmly behind the correct one.
 
 ## Article 6: In service of Cargo
 
