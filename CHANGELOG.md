@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented in this file.
 
+## [0.1.4](https://github.com/joshka/cargo-manifesto/compare/v0.1.3...v0.1.4) - 2027-01-02
+
+### Other
+
+- Lock file maintenance ([#27](https://github.com/joshka/cargo-manifesto/pull/27))
+- Update toml to v1 and refresh the lockfile ([#25](https://github.com/joshka/cargo-manifesto/pull/25))
+
 ## [0.1.3](https://github.com/joshka/cargo-manifesto/compare/v0.1.2...v0.1.3) - 2026-10-21
 
 ### Other
